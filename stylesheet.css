@@ -89,14 +89,14 @@
         }
 
         .hero-image {
-            max-width: 40%;
+            max-width: 30%;
             position: relative;
         }
 
         .hero-image img {
             width: 100%;
             border-radius: 20px;
-            box-shadow: 0 0 30px rgba(56, 189, 248, 0.3); /* Glow effect */
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.3); /* Glow effect */
             border: 2px solid var(--accent);
         }
 
@@ -301,7 +301,7 @@
                 /* --- CONTACT INFO SECTION (UPDATED) --- */
         .contact-info-container {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(350px, 2fr));
             gap: 2rem;
             max-width: 1000px;
             margin: 0 auto;
